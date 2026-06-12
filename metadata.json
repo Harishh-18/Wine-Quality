@@ -1,0 +1,6 @@
+{
+  "name": "Wine Quality Classification using Machine Learning",
+  "description": "An interactive step-by-step educational workbook and simulator demonstrating the complete end-to-end machine learning pipeline for predicting wine quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
